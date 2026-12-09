@@ -33,3 +33,4 @@ execute as @s[scores={nice_actions.stats_trigger=30}] at @s run function nice_ac
 execute as @s[scores={nice_actions.stats_trigger=31}] at @s run function nice_actions:share_stats/hostile/zombie with storage eden:settings nice_actions
 execute as @s[scores={nice_actions.stats_trigger=32}] at @s run function nice_actions:share_stats/hostile/zombie_villager with storage eden:settings nice_actions
 execute as @s[scores={nice_actions.stats_trigger=33}] at @s run function nice_actions:share_stats/hostile/creaking with storage eden:settings nice_actions
+execute as @s[scores={nice_actions.stats_trigger=77}] at @s run function nice_actions:share_stats/hostile/frostbite with storage eden:settings nice_actions

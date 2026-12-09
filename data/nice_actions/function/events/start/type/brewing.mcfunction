@@ -1,5 +1,5 @@
 $execute store result score $required_amount nice_actions.events.counter run random value 4..$(max_amount)
-execute store result score $event_type nice_actions.technical run random value 1..19
+execute store result score $event_type nice_actions.technical run random value 1..20
 scoreboard players set $event_active nice_actions.technical 1
 
 execute if score $event_type nice_actions.technical matches 1 run data modify storage eden:events nice_actions.brewing set value "fire_resistance"
@@ -21,6 +21,7 @@ execute if score $event_type nice_actions.technical matches 16 run data modify s
 execute if score $event_type nice_actions.technical matches 17 run data modify storage eden:events nice_actions.brewing set value "weakness"
 execute if score $event_type nice_actions.technical matches 18 run data modify storage eden:events nice_actions.brewing set value "weaving"
 execute if score $event_type nice_actions.technical matches 19 run data modify storage eden:events nice_actions.brewing set value "wind_charged"
+execute if score $event_type nice_actions.technical matches 20 run data modify storage eden:events nice_actions.brewing set value "freezing"
 
 execute if score $event_type nice_actions.technical matches 1 run data modify storage eden:events nice_actions.msg set value '{"bold":false,"color":"white","italic":false,"text":"Brew "},{"bold":true,"color":"white","italic":false,"score":{"name":"$required_amount","objective":"nice_actions.events.counter"}},{"bold":false,"color":"white","italic":false,"text":" Fire Resistance Potions"}'
 execute if score $event_type nice_actions.technical matches 2 run data modify storage eden:events nice_actions.msg set value '{"bold":false,"color":"white","italic":false,"text":"Brew "},{"bold":true,"color":"white","italic":false,"score":{"name":"$required_amount","objective":"nice_actions.events.counter"}},{"bold":false,"color":"white","italic":false,"text":" Harming Potions"}'
@@ -41,6 +42,7 @@ execute if score $event_type nice_actions.technical matches 16 run data modify s
 execute if score $event_type nice_actions.technical matches 17 run data modify storage eden:events nice_actions.msg set value '{"bold":false,"color":"white","italic":false,"text":"Brew "},{"bold":true,"color":"white","italic":false,"score":{"name":"$required_amount","objective":"nice_actions.events.counter"}},{"bold":false,"color":"white","italic":false,"text":" Weakness Potions"}'
 execute if score $event_type nice_actions.technical matches 18 run data modify storage eden:events nice_actions.msg set value '{"bold":false,"color":"white","italic":false,"text":"Brew "},{"bold":true,"color":"white","italic":false,"score":{"name":"$required_amount","objective":"nice_actions.events.counter"}},{"bold":false,"color":"white","italic":false,"text":" Weaving Potions"}'
 execute if score $event_type nice_actions.technical matches 19 run data modify storage eden:events nice_actions.msg set value '{"bold":false,"color":"white","italic":false,"text":"Brew "},{"bold":true,"color":"white","italic":false,"score":{"name":"$required_amount","objective":"nice_actions.events.counter"}},{"bold":false,"color":"white","italic":false,"text":" Wind Charged Potions"}'
+execute if score $event_type nice_actions.technical matches 20 run data modify storage eden:events nice_actions.msg set value '{"bold":false,"color":"white","italic":false,"text":"Brew "},{"bold":true,"color":"white","italic":false,"score":{"name":"$required_amount","objective":"nice_actions.events.counter"}},{"bold":false,"color":"white","italic":false,"text":" Freezing Potions"}'
 
 execute if score $event_type nice_actions.technical matches 1 run data modify storage eden:events nice_actions.title set value '{"bold":false,"color":"white","italic":false,"text":"Brew Fire Resistance Potions"}'
 execute if score $event_type nice_actions.technical matches 2 run data modify storage eden:events nice_actions.title set value '{"bold":false,"color":"white","italic":false,"text":"Brew Harming Potions"}'
@@ -61,6 +63,7 @@ execute if score $event_type nice_actions.technical matches 16 run data modify s
 execute if score $event_type nice_actions.technical matches 17 run data modify storage eden:events nice_actions.title set value '{"bold":false,"color":"white","italic":false,"text":"Brew Weakness Potions"}'
 execute if score $event_type nice_actions.technical matches 18 run data modify storage eden:events nice_actions.title set value '{"bold":false,"color":"white","italic":false,"text":"Brew Weaving Potions"}'
 execute if score $event_type nice_actions.technical matches 19 run data modify storage eden:events nice_actions.title set value '{"bold":false,"color":"white","italic":false,"text":"Brew Wind Charged Potions"}'
+execute if score $event_type nice_actions.technical matches 20 run data modify storage eden:events nice_actions.title set value '{"bold":false,"color":"white","italic":false,"text":"Brew Freezing Potions"}'
 
 function nice_actions:events/start/send_msg with storage eden:events nice_actions
 scoreboard objectives setdisplay list nice_actions.events.counter

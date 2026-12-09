@@ -65,6 +65,7 @@ scoreboard objectives remove nice_actions.stats.killed.evoker
 scoreboard objectives remove nice_actions.stats.killed.ghast
 scoreboard objectives remove nice_actions.stats.killed.guardian
 scoreboard objectives remove nice_actions.stats.killed.hoglin
+scoreboard objectives remove nice_actions.stats.killed.frostbite
 scoreboard objectives remove nice_actions.stats.killed.husk
 scoreboard objectives remove nice_actions.stats.killed.illusioner
 scoreboard objectives remove nice_actions.stats.killed.magma_cube

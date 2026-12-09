@@ -103,6 +103,7 @@ scoreboard objectives add nice_actions.stats.killed.evoker minecraft.killed:mine
 scoreboard objectives add nice_actions.stats.killed.ghast minecraft.killed:minecraft.ghast
 scoreboard objectives add nice_actions.stats.killed.guardian minecraft.killed:minecraft.guardian
 scoreboard objectives add nice_actions.stats.killed.hoglin minecraft.killed:minecraft.hoglin
+scoreboard objectives add nice_actions.stats.killed.frostbite minecraft.killed:minecraft.frostbite
 scoreboard objectives add nice_actions.stats.killed.husk minecraft.killed:minecraft.husk
 scoreboard objectives add nice_actions.stats.killed.illusioner minecraft.killed:minecraft.illusioner
 scoreboard objectives add nice_actions.stats.killed.magma_cube minecraft.killed:minecraft.magma_cube
@@ -164,4 +165,4 @@ tag @a remove nice_actions.warmup.done
 function nice_actions:start
 
 ##set data pack version
-data modify storage eden:datapack nice_actions.version set value "3.2"
+data modify storage eden:datapack nice_actions.version set value "3.3"

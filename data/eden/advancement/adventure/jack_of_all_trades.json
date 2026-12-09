@@ -181,6 +181,14 @@
         }
       }
     },
+    "brew_freezing": {
+      "trigger": "minecraft:brewed_potion",
+      "conditions": {
+        "potion": {
+          "potion": "minecraft:freezing"
+        }
+      }
+    },
     "brew_leaping": {
       "trigger": "minecraft:brewed_potion",
       "conditions": {
@@ -688,6 +696,7 @@
       "brew_fire_resistance",
       "brew_harming",
       "brew_wind_charged",
+      "brew_freezing",
       "brew_leaping",
       "brew_water_breathing",
       "brew_weakness",

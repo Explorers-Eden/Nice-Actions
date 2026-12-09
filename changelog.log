@@ -1,6 +1,7 @@
-# Minecraft Version(s): 26.3
+# Minecraft Version(s): 26.4
 ## Changes:
-- Quick Actions menu grid got extended to 3 columns
-- Quick Action buttons now have Icon prefixes
+- Updated to Minecraft 26.4
+- Added Frostbite kills to the statistics you can share
+- Added a daily event for brewing Freezing Potions (also counts towards "Jack of all Trades")
 
 ## Fixes:

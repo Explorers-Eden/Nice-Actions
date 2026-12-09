@@ -110,6 +110,15 @@
     },
     {
       "label": {
+        "translate": "entity.minecraft.frostbite"
+      },
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger nice_actions.stats_trigger set 77"
+      }
+    },
+    {
+      "label": {
         "translate": "entity.minecraft.ghast"
       },
       "action": {
